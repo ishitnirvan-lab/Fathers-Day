@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Happy Father's Day Dad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-live="polite">
+    <div class="loader-heart">&hearts;</div>
+    <p>Preparing Something Special For Dad</p>
+    <div class="progress"><span></span></div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <canvas class="celebration-canvas" id="celebrationCanvas"></canvas>
+
+  <nav class="top-nav" aria-label="Main navigation">
+    <a href="#hero" class="brand">For Dad</a>
+    <div class="nav-links">
+      <a href="#museum">Memories</a>
+      <a href="#letter">Letter</a>
+      <a href="#finale">Finale</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero page" id="hero">
+      <div class="hero-bg" data-parallax></div>
+      <div class="sun-orbit"></div>
+      <div class="particle-field" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="music-panel glass">
+        <button class="icon-button" id="musicToggle" aria-label="Play music">
+          <span id="musicIcon">Play</span>
+        </button>
+        <div class="visualizer" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.38" aria-label="Music volume">
+      </div>
+
+      <audio id="bgMusic" loop>
+  <source src="assets/Tu Mileya(KoshalWorld.Com).mp3" type="audio/mpeg">
+</audio>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">A cinematic gift made with infinite love</p>
+        <h1>Happy Father's Day Dad <span>&hearts;</span></h1>
+        <p class="hero-subtitle">Every step I take today is because you walked beside me yesterday.</p>
+        <div class="typing-line" id="typingLine"></div>
+        <a class="primary-button" href="#museum">Begin Our Journey</a>
+      </div>
+    </section>
+
+    <section class="museum page" id="museum">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Memory Museum</p>
+          <h2>Our Beautiful Memories</h2>
+          <p>The photo that says everything: love, guidance, strength, and the quiet pride of walking through life together.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="memory-frame circle reveal">
+            <img src="assets/memory-childhood.jpg" alt="Dad holding me as a child" loading="lazy">
+          </figure>
+          <figure class="memory-frame polaroid reveal">
+            <img src="assets/IMG-20250906-WA0005.jpg" alt="Dad and Mom in a family memory" loading="lazy">
+            <figcaption>Family, love, and every blessing.</figcaption>
+          </figure>
+          <figure class="memory-frame square reveal">
+            <img src="assets/memory-trip.jpg" alt="Family trip selfie with Dad" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="quote-cloud glass reveal" id="quoteCloud">
+          A father is someone you look up to no matter how tall you grow.
+        </div>
+
+        <div class="counter-grid">
+          <article class="stat-card glass reveal">
+            <strong data-count="18">0</strong>
+            <span>Years of Love</span>
+          </article>
+          <article class="stat-card glass reveal">
+            <strong data-count="999">0</strong>
+            <span>Best Advice Given</span>
+          </article>
+          <article class="stat-card glass reveal">
+            <strong data-count="72">0</strong>
+            <span>Family Adventures</span>
+          </article>
+          <article class="stat-card glass reveal">
+            <strong data-count="1000">0</strong>
+            <span>Laughs Shared</span>
+          </article>
+          <article class="stat-card glass reveal">
+            <strong>&infin;</strong>
+            <span>Support Level</span>
+          </article>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <span>01</span>
+            <h3>My Childhood</h3>
+            <p>You gave me safety before I even knew how much that mattered.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>02</span>
+            <h3>School Days</h3>
+            <p>You taught me discipline, patience, and the courage to keep trying.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>03</span>
+            <h3>Family Trips</h3>
+            <p>The roads were better because you were leading the way.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>04</span>
+            <h3>Celebrations</h3>
+            <p>Every proud smile from you became a memory I still carry.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>05</span>
+            <h3>Special Moments</h3>
+            <p>The smallest moments with you became the biggest treasures.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>06</span>
+            <h3>Future Adventures</h3>
+            <p>More stories, more laughter, more reasons to say thank you.</p>
+          </article>
+        </div>
+
+        <div class="scrapbook-band">
+          <div class="family-tree glass reveal">
+            <h3>Family Tree</h3>
+            <div class="tree">
+              <span>Dad</span>
+              <span>Love</span>
+              <span>Me</span>
+            </div>
+          </div>
+          <div class="gratitude-wall glass reveal">
+            <h3>Gratitude Wall</h3>
+            <p>Thank you for your love, guidance, sacrifices, protection, belief, and endless support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter page" id="letter">
+      <div class="stars"></div>
+      <div class="section-shell narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Letter To My Hero</p>
+          <h2>Dear Dad</h2>
+        </div>
+        <article class="letter-card reveal">
+          <div class="paper-fold"></div>
+          <p>Dear Dad,</p>
+          <p>Every lesson you taught me became a foundation for my future.</p>
+          <p>Every sacrifice you made became an opportunity for my dreams.</p>
+          <p>Every moment of support gave me strength.</p>
+          <p>Thank you for believing in me even when I doubted myself.</p>
+          <p>You are my teacher, protector, guide, and hero.</p>
+          <p>No words can truly express how grateful I am.</p>
+          <p>Happy Father's Day.</p>
+          <p class="signature">I love you &hearts;</p>
+        </article>
+        <div class="voice-card glass reveal">
+          <label for="voiceInput">Play Personal Message</label>
+          <input id="voiceInput" type="file" accept="audio/*">
+          <audio id="voicePlayer" controls></audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale page" id="finale">
+      <div class="universe"></div>
+      <div class="aurora"></div>
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Grand Finale</p>
+          <h2>The World's Best Dad</h2>
+        </div>
+
+        <div class="awards-grid">
+          <article class="award-card reveal"><div><h3>Best Father Award</h3><p>For a lifetime of love.</p></div></article>
+          <article class="award-card reveal"><div><h3>Family Hero Award</h3><p>For always showing up.</p></div></article>
+          <article class="award-card reveal"><div><h3>Greatest Teacher Award</h3><p>For lessons that shaped me.</p></div></article>
+          <article class="award-card reveal"><div><h3>Biggest Supporter Award</h3><p>For believing before anyone else.</p></div></article>
+          <article class="award-card reveal"><div><h3>Lifetime Inspiration Award</h3><p>For being my forever role model.</p></div></article>
+        </div>
+
+        <button class="surprise-button reveal" id="surpriseButton">Open Your Surprise</button>
+        <div class="surprise-message" id="surpriseMessage">
+          <h2>I LOVE YOU DAD &hearts;</h2>
+          <p>Thank you for everything Dad. You will always be my hero.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with Infinite Love &hearts;</p>
+    <p>Happy Father's Day 2026</p>
+    <p>For The Best Dad In The World</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
